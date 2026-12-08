@@ -1,7 +1,7 @@
 # <img src="assets/icon.png" alt="" width="64" align="center"> Perkons Mod Matrix Desktop
 
 The [Mod Matrix](https://github.com/kiteless/perkons-re) for the Erica Synths Pērkons HD-01,
-as a desktop app for Mac and Windows (and, not tested yet, Linux). Load your official firmware, tick the mods you want,
+as a desktop app for Mac, Windows and Linux. Load your official firmware, tick the mods you want,
 and get a modded firmware file to flash. Read each mod's user guide in the app, too. No Git,
 Python, compiler or terminal needed.
 
