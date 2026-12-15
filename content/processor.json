@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-17",
+  "updated": "2026-12-15",
   "official": 175,
   "limits": {
     "triggers": 100,
@@ -44,7 +44,13 @@
     { "id": "kl", "name": "Kick Lab", "from": "remixed123", "low": 190, "high": 480,
       "heaviest": "drive, delay, rumble and noise all on; most presets alone are close to an official voice" },
     { "id": "ak", "name": "Akords", "from": "remixed123", "low": 380, "high": 660,
-      "heaviest": "Hollow, then Bell, Organ and Keys; every chord type costs about the same; the formant presets (Talk, Wah) are the lightest" }
+      "heaviest": "Hollow, then Bell, Organ and Keys; every chord type costs about the same; the formant presets (Talk, Wah) are the lightest" },
+    { "id": "st", "name": "STONE", "from": "kiteless", "low": 350, "high": 420,
+      "heaviest": "the three-note voicings (ALGO positions 2 and 3); the delay time, harmonics and bloom make little difference" },
+    { "id": "zv", "name": "Zvargulis", "from": "frankoooooooo", "low": 175, "high": 555,
+      "heaviest": "the 808 and 909 hats, about the same in every MODE; the CR-78 is the lightest, about an official voice with Metal (PARAM1) fully left" },
+    { "id": "pl", "name": "Plauksta", "from": "frankoooooooo", "low": 170, "high": 360,
+      "heaviest": "the membrane, and the tabla playing both drums (MODE position 3); the 808 conga costs about an official voice" }
   ],
   "other_mods": [
     { "name": "FX SIDECHAIN", "runs_on": "sound processor",

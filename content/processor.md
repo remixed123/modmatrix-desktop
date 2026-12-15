@@ -1,4 +1,4 @@
-<!-- pmm:page format=1 updated=2026-11-20 -->
+<!-- pmm:page format=1 updated=2026-12-15 -->
 
 # Processor and memory
 
@@ -105,7 +105,8 @@ build can play one kit cleanly and crackle on another.
 
 ### Voices 1 and 2 <span class="muted">done last</span>
 
-The **official engines** and **light** engines (Zibens, Step Sampler playing forward or reverse).
+The **official engines** and **light** engines (Zibens, Step Sampler playing forward or reverse,
+Plauksta's 808 conga, Zvargulis's CR-78).
 At most **one** medium or heavy engine here, beside a light one.
 
 </div>
@@ -114,12 +115,13 @@ At most **one** medium or heavy engine here, beside a light one.
 ### Voices 3 and 4 <span class="muted">done first</span>
 
 The **medium**, **heavy** and **very heavy** engines:
-Akords, Synth Lab, Kick Lab with its effects on, Step Sampler on granular.
+Akords, Zvargulis (808 and 909), Synth Lab, STONE, Kick Lab with its effects on, Plauksta's
+membrane and tabla, Step Sampler on granular.
 
 </div>
 </div>
 
-- Avoid two heavy engines on voices 1 and 2 together, Akords especially.
+- Avoid two heavy engines on voices 1 and 2 together, Akords and Zvargulis especially.
 - Four heavy engines at once is too much wherever they are. The planner below shows how much a kit
   takes.
 - An engine uses no processor while it isn't chosen on a voice, but it still takes memory: a build
